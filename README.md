@@ -4,7 +4,22 @@
 
 我们希望帮助你 **「以最简单的方式来写好简历，只需专注于自身的内容而无需关注排版」**
 
-立即体验 👉  https://www.mujicv.com
+在线地址: https://www.mujicv.com/ （唯一官方域名，谨防 mujijianli.com 等第三方导流仿站）
+
+## 核心功能与免费额度（2026-12）
+
+| 维度 | 免费版 | 个人 VIP（9.9/月 · 29.9/年 · 39.9/永久） |
+|---|---|---|
+| 导出格式与次数 | PDF / MD / PNG 不限次数（登录态） | PDF / MD / PNG 不限次数 |
+| 编辑模式 | TipTap 所见即所得 + CodeMirror 源码 + 移动端适配 | 相同 |
+| 文档导入 | `.md` / `.docx` / `.pdf` 转 Markdown（≤10MB，PDF 前 15 页，20 次/小时） | 相同 |
+| 云端简历份数 | 2 份 | 15 份 |
+| AI 写作助手（提问/优化/精简） | 5 次/月 | 20 次/月 |
+| 证件照上传上限 | 500KB | 3MB |
+| 特色插件 | 智能一页、智能检测（30 次/分钟限频） | 另含中英文翻译插件（每 3 小时 10 次） |
+| 模板与主题 | 38 份免费岗位模板 / 8 套可换色主题 | 全部官方主题与后续新功能 |
+
+常用链接：[定价对比](https://www.mujicv.com/pricing/) · [工具横评](https://www.mujicv.com/alternatives/) · [PDF/Word 导入指南](https://www.mujicv.com/guide/pdf-to-markdown-resume/) · [智能一页](https://www.mujicv.com/guide/one-page-resume-maker/) · [程序员模板指南](https://www.mujicv.com/guide/programmer-markdown-resume/)
 
 # 功能特点
 
