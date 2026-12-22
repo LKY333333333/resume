@@ -34,7 +34,7 @@ export const themes = [
 ];
 
 export const LOCAL_STORE = {
-  MD_RESUME: "md-resume",
+  MD_RESUME: "md-resume-v2",
   MD_COUNT: "md-count",
   MD_THEME: "md-theme",
   MD_COLOR: "md-color",
