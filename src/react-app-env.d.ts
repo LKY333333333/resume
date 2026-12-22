@@ -2,6 +2,11 @@
 /// <reference types="react" />
 /// <reference types="react-dom" />
 
+declare module 'rs-md-html-parser' {
+  const htmlParser: (element: HTMLElement) => void;
+  export default htmlParser;
+}
+
 declare namespace NodeJS {
   interface ProcessEnv {
     readonly NODE_ENV: 'development' | 'production' | 'test';
