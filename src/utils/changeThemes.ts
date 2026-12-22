@@ -2,7 +2,7 @@ import axios from 'axios';
 
 export async function getTheme(type: string) {
     const base = process.env.PUBLIC_URL || '';
-    const result = await axios.get(`${base}/themes/${type}.css?v=2`);
+    const result = await axios.get(`${base}/themes/${type}.css?v=3`);
     const themesStyles = document.getElementById('rs-themes-data');
     if (themesStyles) {
         try {

@@ -63,6 +63,8 @@ GPA 3.59/4.0 · 加权平均分 85.78 · 专业排名 18/105（前 17.1%）
 :::
 
 ::: right
+![证件照](https://lky333333333.github.io/resume/photos/liu-kaiyuan-id.png)
+
 北京 · 随时到岗
 
 学期每周 3 天 · 寒暑假全职 · 实习 3 个月

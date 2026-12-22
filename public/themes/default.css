@@ -283,3 +283,9 @@
 .break-line {
   height: 2px;
 }
+.rs-view .h1_block .right img {
+  width: 72px;
+  height: 96px;
+  object-fit: cover;
+  margin: 0 30px 4px 0;
+}
