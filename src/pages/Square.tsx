@@ -68,7 +68,7 @@ const Square = () => {
 
   useEffect(() => {
     const queryTemplate = async () => {
-      const result = await axios.get('/data/template.json');
+      const result = await axios.get(`${process.env.PUBLIC_URL || ''}/data/template.json`);
       const resultList = result.data.map((item: any) => ({...item, themeColor: themes.find(theme => item.theme === theme.id)?.defaultColor})) as TemplateItem[];
       setList(resultList);
     }
